@@ -3,10 +3,13 @@
 
 [tui]
 status_line = [
+  "run-state",
   "model-with-reasoning",
   "current-dir",
   "git-branch",
+  "branch-changes",
   "context-used",
   "five-hour-limit",
   "weekly-limit",
+  "fast-mode",
 ]
