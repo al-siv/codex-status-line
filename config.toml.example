@@ -1,0 +1,12 @@
+# Add or merge this table into ~/.codex/config.toml.
+# Start a new Codex session after saving.
+
+[tui]
+status_line = [
+  "model-with-reasoning",
+  "current-dir",
+  "git-branch",
+  "context-used",
+  "five-hour-limit",
+  "weekly-limit",
+]
